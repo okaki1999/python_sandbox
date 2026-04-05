@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>Echo</title>
+</head>
+<body>
+  <h1>Echo</h1>
+  <input type="text" id="input" placeholder="何か入力してね">
+  <button onclick="echo()">送信</button>
+  <p id="output"></p>
+
+  <script>
+    function echo() {
+      const text = document.getElementById("input").value;
+      document.getElementById("output").textContent = "Echo: " + text;
+    }
+  </script>
+</body>
+</html>
